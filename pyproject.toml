@@ -1,0 +1,10 @@
+[project]
+name = "webcam"
+version = "0.1.0"
+description = "Logitech MX Brio webcam controller — software controls + UVC hardware layer"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "opencv-python>=4.13.0.92",
+    "pyusb>=1.3.1",
+]
